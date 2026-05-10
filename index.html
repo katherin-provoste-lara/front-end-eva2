@@ -1,0 +1,776 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Municipalidad de Cholchol</title>
+
+  <!-- Bootstrap 5 CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <!-- Bootstrap Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet" />
+  <!-- Google Fonts -->
+  <link
+    href="https://fonts.googleapis.com/css2?family=Merriweather:wght@400;700;900&family=Source+Sans+3:wght@300;400;600;700&display=swap"
+    rel="stylesheet" />
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body id="body" class="light">
+  <!-- =============================================
+     TOP BAR
+============================================= -->
+  <div class="topbar d-none d-md-block" role="complementary" aria-label="Información de contacto">
+    <div class="container d-flex justify-content-between">
+      <div class="d-flex gap-4">
+        <span><i class="bi bi-geo-alt-fill me-1" aria-hidden="true"></i>O'Higgins 502, Cholchol</span>
+        <span><i class="bi bi-telephone-fill me-1" aria-hidden="true"></i>(+56 45) 2 641000</span>
+        <span><i class="bi bi-envelope-fill me-1" aria-hidden="true"></i>municipio@municholchol.cl</span>
+      </div>
+      <div class="d-flex gap-3 align-items-center">
+        <a href="#" aria-label="Facebook"><i class="bi bi-facebook"></i></a>
+        <a href="#" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+        <a href="#" aria-label="Twitter"><i class="bi bi-twitter-x"></i></a>
+      </div>
+    </div>
+  </div>
+
+  <!-- =============================================
+     NAVBAR - CE4: Semántica HTML5
+============================================= -->
+  <nav id="mainNav" class="navbar navbar-expand-lg sticky-top" role="navigation" aria-label="Navegación principal">
+    <div class="container">
+      <a class="navbar-brand d-flex align-items-center gap-2" href="#" aria-label="Ir al inicio">
+        <img src="/logocholchol.png" alt="Logo" />
+        <div class="brand-text">
+          Municipalidad<span>de Cholchol</span>
+        </div>
+      </a>
+
+
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu"
+        aria-controls="navMenu" aria-expanded="false" aria-label="Abrir menú de navegación">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="navMenu">
+        <ul class="navbar-nav ms-auto gap-1" role="list">
+          <li class="nav-item" role="listitem">
+            <a class="nav-link active" href="#hero" aria-current="page">Inicio</a>
+          </li>
+          <li class="nav-item" role="listitem">
+            <a class="nav-link" href="#noticias">Noticias</a>
+          </li>
+          <li class="nav-item" role="listitem">
+            <a class="nav-link" href="#tramites">Trámites</a>
+          </li>
+          <li class="nav-item" role="listitem">
+            <a class="nav-link" href="#galeria">Galería</a>
+          </li>
+          <li class="nav-item" role="listitem">
+            <a class="nav-link" href="#preguntas">Preguntas</a>
+          </li>
+          <li class="nav-item" role="listitem">
+            <a class="nav-link" href="#contacto">Contacto</a>
+          </li>
+        </ul>
+      </div>
+      <!-- CE1: Toggle modo alto contraste -->
+      <button id="btn-contrast" class="custom-tooltip-wrap"
+        style="background:none;border:none;color:rgba(255,255,255,.7);cursor:pointer;font-size:.85rem;"
+        aria-label="Activar modo alto contraste">
+        <i class="bi bi-eye-fill"></i>
+        <span class="custom-tooltip-box">Alto contraste</span>
+      </button>
+
+      <!-- <div class="nav-right"> -->
+      <!-- Toggle día / noche -->
+      <button id="toggleTheme" class="custom-tooltip-wrap"
+        style="background:none;border:none;color:rgba(255,255,255,.7);cursor:pointer;font-size:.85rem;"
+        aria-label="Activar modo nocturno">🌙
+        <span class="custom-tooltip-box">Activar modo nocturno</span>
+      </button>
+      <!-- Hamburger para móvil -->
+      <!-- <button id="hamburger" class="hamburger">&#9776;</button> -->
+      <!-- </div> -->
+
+    </div>
+  </nav>
+
+  <!-- =============================================
+     HERO - CE3: Slideshow dinámico DOM
+============================================= -->
+  <main id="main-content">
+    <section id="hero" aria-label="Portada principal">
+      <div class="hero-slides" aria-hidden="true">
+        <div class="hero-slide hero-slide-1 active"></div>
+        <div class="hero-slide hero-slide-2"></div>
+        <div class="hero-slide hero-slide-3"></div>
+      </div>
+
+      <div class="container hero-content">
+        <div class="row">
+          <div class="col-lg-7">
+            <div class="hero-eyebrow">Municipalidad de Cholchol</div>
+            <h1 class="hero-title">
+              Construyendo<br>
+              <span class="accent">juntos</span> el<br>
+              Cholchol que soñamos
+            </h1>
+            <p class="hero-subtitle">
+              Servicios municipales modernos al alcance de todos.
+              Transparencia, participación ciudadana y compromiso
+              con el desarrollo de nuestra comuna.
+            </p>
+            <div class="d-flex flex-wrap gap-3">
+              <a href="#tramites" class="btn-hero-primary">
+                <i class="bi bi-grid-fill me-2" aria-hidden="true"></i>Ver Trámites
+              </a>
+              <a href="#contacto" class="btn-hero-outline">
+                <i class="bi bi-chat-dots me-2" aria-hidden="true"></i>Contáctenos
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Dots de navegación del slideshow -->
+      <div class="hero-dots" role="group" aria-label="Diapositivas del hero">
+        <button class="hero-dot active" data-index="0" aria-label="Diapositiva 1"></button>
+        <button class="hero-dot" data-index="1" aria-label="Diapositiva 2"></button>
+        <button class="hero-dot" data-index="2" aria-label="Diapositiva 3"></button>
+      </div>
+    </section>
+
+    <!-- =============================================
+     NOTICIAS
+============================================= -->
+    <section id="noticias" class="py-5" aria-labelledby="noticias-heading">
+      <div class="container">
+        <div class="row mb-4">
+          <div class="col-md-8">
+            <p class="text-uppercase fw-bold small mb-1" style="color:var(--color-secondary);letter-spacing:1px;">
+              Actualidad
+            </p>
+            <h2 class="section-title" id="noticias-heading">Últimas Noticias</h2>
+          </div>
+          <div class="col-md-4 d-flex align-items-end justify-content-md-end">
+            <a href="#" class="btn btn-outline-primary btn-sm fw-bold">
+              Ver todas <i class="bi bi-arrow-right ms-1" aria-hidden="true"></i>
+            </a>x
+          </div>
+        </div>
+
+        <div class="row g-4" id="noticias-grid">
+          <!-- Noticia 1 -->
+          <div class="col-md-6 col-lg-4 reveal">
+            <article class="news-card card h-100" aria-label="Noticia: Obras en el centro">
+              <div class="img-wrap">
+                <img src="https://images.unsplash.com/photo-1504307651254-35680f356dfd?w=600&q=80" class="card-img-top"
+                  alt="Trabajadores realizando obras viales en el centro de Cholchol" loading="lazy" />
+              </div>
+              <div class="card-body">
+                <span class="badge-category">Obras</span>
+                <h3 class="card-title mt-2">Inicio de obras de pavimentación en Avenida Lonko</h3>
+                <p class="card-text mt-2">
+                  El municipio dio inicio a las obras de mejoramiento vial en la principal
+                  arteria de Cholchol, beneficiando a más de 3.000 vecinos.
+                </p>
+              </div>
+              <div class="card-footer d-flex justify-content-between align-items-center">
+                <span><i class="bi bi-calendar3 me-1" aria-hidden="true"></i>5 mayo, 2026</span>
+                <a href="#" class="text-decoration-none fw-bold" style="color:var(--color-primary);">
+                  Leer más <i class="bi bi-arrow-right" aria-hidden="true"></i>
+                </a>
+              </div>
+            </article>
+          </div>
+
+          <!-- Noticia 2 -->
+          <div class="col-md-6 col-lg-4 reveal">
+            <article class="news-card card h-100" aria-label="Noticia: Taller de emprendimiento">
+              <div class="img-wrap">
+                <img src="https://images.unsplash.com/photo-1515187029135-18ee286d815b?w=600&q=80" class="card-img-top"
+                  alt="Personas participando de un taller de emprendimiento en la municipalidad" loading="lazy" />
+              </div>
+              <div class="card-body">
+                <span class="badge-category" style="background:var(--color-accent);color:var(--color-dark);">
+                  Capacitación
+                </span>
+                <h3 class="card-title mt-2">Talleres gratuitos de emprendimiento para mujeres</h3>
+                <p class="card-text mt-2">
+                  OMIL y FOSIS se unen para ofrecer 120 cupos en talleres de emprendimiento
+                  para mujeres de la comuna.
+                </p>
+              </div>
+              <div class="card-footer d-flex justify-content-between align-items-center">
+                <span><i class="bi bi-calendar3 me-1" aria-hidden="true"></i>2 mayo, 2026</span>
+                <a href="#" class="text-decoration-none fw-bold" style="color:var(--color-primary);">
+                  Leer más <i class="bi bi-arrow-right" aria-hidden="true"></i>
+                </a>
+              </div>
+            </article>
+          </div>
+
+          <!-- Noticia 3 -->
+          <div class="col-md-6 col-lg-4 reveal">
+            <article class="news-card card h-100" aria-label="Noticia: Jardín infantil">
+              <div class="img-wrap">
+                <img src="https://images.unsplash.com/photo-1503676260728-1c00da094a0b?w=600&q=80" class="card-img-top"
+                  alt="Niños jugando en jardín infantil municipal de Cholchol" loading="lazy" />
+              </div>
+              <div class="card-body">
+                <span class="badge-category" style="background:#7b1fa2;">Educación</span>
+                <h3 class="card-title mt-2">Nuevo jardín infantil municipal comienza a recibir matrículas</h3>
+                <p class="card-text mt-2">
+                  Con capacidad para 80 niños y niñas de 3 meses a 4 años, el jardín
+                  estará disponible a partir de junio.
+                </p>
+              </div>
+              <div class="card-footer d-flex justify-content-between align-items-center">
+                <span><i class="bi bi-calendar3 me-1" aria-hidden="true"></i>28 abril, 2026</span>
+                <a href="#" class="text-decoration-none fw-bold" style="color:var(--color-primary);">
+                  Leer más <i class="bi bi-arrow-right" aria-hidden="true"></i>
+                </a>
+              </div>
+            </article>
+          </div>
+        </div>
+
+        <!-- CE3: Botón "Cargar más noticias" - DOM dinámico -->
+        <div class="text-center mt-4">
+          <button id="btn-load-more" class="btn btn-outline-secondary" aria-label="Cargar más noticias"
+            style="font-weight:600;">
+            <i class="bi bi-plus-circle me-2" aria-hidden="true"></i>Cargar más noticias
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- =============================================
+     TRÁMITES ONLINE - CE3: Filtro DOM
+============================================= -->
+    <section id="tramites" class="py-5" aria-labelledby="tramites-heading">
+      <div class="container">
+        <div class="text-center mb-4 reveal">
+          <p class="text-uppercase fw-bold small mb-1" style="color:var(--color-secondary);letter-spacing:1px;">
+            Servicios digitales
+          </p>
+          <h2 class="section-title text-center" id="tramites-heading">Trámites en Línea</h2>
+          <p class="text-muted mt-3 mx-auto" style="max-width:520px;">
+            Realiza tus gestiones municipales desde la comodidad de tu hogar,
+            sin filas ni esperas.
+          </p>
+        </div>
+
+        <!-- Filtros - CE1: Evento click + CE3: DOM -->
+        <div class="d-flex flex-wrap justify-content-center gap-2 mb-4" role="group" aria-label="Filtrar trámites">
+          <button class="filter-btn active" data-filter="all">Todos</button>
+          <button class="filter-btn" data-filter="licencias">Licencias</button>
+          <button class="filter-btn" data-filter="pagos">Pagos</button>
+          <button class="filter-btn" data-filter="certificados">Certificados</button>
+          <button class="filter-btn" data-filter="permisos">Permisos</button>
+        </div>
+
+        <!-- Contador de resultados CE3 -->
+        <p id="tramite-count" class="text-muted small text-center mb-3" aria-live="polite"></p>
+
+        <div class="row g-3" id="tramites-grid">
+          <div class="col-md-6 col-lg-4 tramite-item" data-category="licencias">
+            <a href="#" class="tramite-card" role="button" aria-label="Solicitar Licencia de Conducir">
+              <div class="tramite-icon" aria-hidden="true"><i class="bi bi-car-front-fill"></i></div>
+              <div>
+                <h6>Licencia de Conducir</h6>
+                <p>Solicitud, renovación y duplicado de licencias municipales.</p>
+              </div>
+              <i class="bi bi-chevron-right ms-auto text-muted" aria-hidden="true"></i>
+            </a>
+          </div>
+          <div class="col-md-6 col-lg-4 tramite-item" data-category="pagos">
+            <a href="#" class="tramite-card" role="button" aria-label="Pagar contribuciones">
+              <div class="tramite-icon" aria-hidden="true"><i class="bi bi-bank2"></i></div>
+              <div>
+                <h6>Pago de Contribuciones</h6>
+                <p>Paga tus contribuciones de bienes raíces en línea.</p>
+              </div>
+              <i class="bi bi-chevron-right ms-auto text-muted" aria-hidden="true"></i>
+            </a>
+          </div>
+          <div class="col-md-6 col-lg-4 tramite-item" data-category="certificados">
+            <a href="#" class="tramite-card" role="button" aria-label="Certificado de Residencia">
+              <div class="tramite-icon" aria-hidden="true"><i class="bi bi-house-check-fill"></i></div>
+              <div>
+                <h6>Certificado de Residencia</h6>
+                <p>Obtén tu certificado en formato digital con firma electrónica.</p>
+              </div>
+              <i class="bi bi-chevron-right ms-auto text-muted" aria-hidden="true"></i>
+            </a>
+          </div>
+          <div class="col-md-6 col-lg-4 tramite-item" data-category="permisos">
+            <a href="#" class="tramite-card" role="button" aria-label="Permiso de Circulación">
+              <div class="tramite-icon" aria-hidden="true"><i class="bi bi-file-earmark-check-fill"></i></div>
+              <div>
+                <h6>Permiso de Circulación</h6>
+                <p>Renueva el permiso de circulación de tu vehículo.</p>
+              </div>
+              <i class="bi bi-chevron-right ms-auto text-muted" aria-hidden="true"></i>
+            </a>
+          </div>
+          <div class="col-md-6 col-lg-4 tramite-item" data-category="pagos">
+            <a href="#" class="tramite-card" role="button" aria-label="Pago de Patente Comercial">
+              <div class="tramite-icon" aria-hidden="true"><i class="bi bi-shop-window"></i></div>
+              <div>
+                <h6>Patente Comercial</h6>
+                <p>Solicitud, renovación y pago de patentes comerciales.</p>
+              </div>
+              <i class="bi bi-chevron-right ms-auto text-muted" aria-hidden="true"></i>
+            </a>
+          </div>
+          <div class="col-md-6 col-lg-4 tramite-item" data-category="certificados">
+            <a href="#" class="tramite-card" role="button" aria-label="Certificado de Avalúo Fiscal">
+              <div class="tramite-icon" aria-hidden="true"><i class="bi bi-clipboard-data-fill"></i></div>
+              <div>
+                <h6>Certificado de Avalúo Fiscal</h6>
+                <p>Descarga el certificado de avalúo de tu propiedad.</p>
+              </div>
+              <i class="bi bi-chevron-right ms-auto text-muted" aria-hidden="true"></i>
+            </a>
+          </div>
+          <div class="col-md-6 col-lg-4 tramite-item" data-category="permisos">
+            <a href="#" class="tramite-card" role="button" aria-label="Permiso de Edificación">
+              <div class="tramite-icon" aria-hidden="true"><i class="bi bi-building-fill-gear"></i></div>
+              <div>
+                <h6>Permiso de Edificación</h6>
+                <p>Ingresa solicitudes de permiso de construcción.</p>
+              </div>
+              <i class="bi bi-chevron-right ms-auto text-muted" aria-hidden="true"></i>
+            </a>
+          </div>
+          <div class="col-md-6 col-lg-4 tramite-item" data-category="licencias">
+            <a href="#" class="tramite-card" role="button" aria-label="Licencia Médica">
+              <div class="tramite-icon" aria-hidden="true"><i class="bi bi-heart-pulse-fill"></i></div>
+              <div>
+                <h6>Licencia Médica</h6>
+                <p>Presentación y tramitación de licencias médicas en línea.</p>
+              </div>
+              <i class="bi bi-chevron-right ms-auto text-muted" aria-hidden="true"></i>
+            </a>
+          </div>
+          <div class="col-md-6 col-lg-4 tramite-item" data-category="certificados">
+            <a href="#" class="tramite-card" role="button" aria-label="Certificado de No Expropiación">
+              <div class="tramite-icon" aria-hidden="true"><i class="bi bi-shield-check-fill"></i></div>
+              <div>
+                <h6>Certificado de No Expropiación</h6>
+                <p>Verifica si tu propiedad está afecta a expropiación.</p>
+              </div>
+              <i class="bi bi-chevron-right ms-auto text-muted" aria-hidden="true"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =============================================
+     GALERÍA - CE1: Lightbox evento click
+============================================= -->
+    <section id="galeria" class="py-5" style="background:var(--color-light);" aria-labelledby="galeria-heading">
+      <div class="container">
+        <div class="text-center mb-4 reveal">
+          <p class="text-uppercase fw-bold small mb-1" style="color:var(--color-secondary);letter-spacing:1px;">
+            Nuestra comuna
+          </p>
+          <h2 class="section-title text-center" id="galeria-heading">Galería de Cholchol</h2>
+        </div>
+        <div class="row g-3">
+          <div class="col-6 col-md-4 col-lg-3 reveal">
+            <img src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=600&q=80" class="gallery-img"
+              alt="Paisaje montañoso de la región de Cholchol al atardecer"
+              data-full="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=1400&q=90" tabindex="0"
+              role="button" aria-label="Ampliar imagen: Paisaje de Cholchol" loading="lazy" />
+          </div>
+          <div class="col-6 col-md-4 col-lg-3 reveal">
+            <img src="https://images.unsplash.com/photo-1519389950473-47ba0277781c?w=600&q=80" class="gallery-img"
+              alt="Actividad comunitaria en la plaza de Cholchol"
+              data-full="https://images.unsplash.com/photo-1519389950473-47ba0277781c?w=1400&q=90" tabindex="0"
+              role="button" aria-label="Ampliar imagen: Actividad comunitaria" loading="lazy" />
+          </div>
+          <div class="col-6 col-md-4 col-lg-3 reveal">
+            <img src="https://images.unsplash.com/photo-1560179707-f14e90ef3623?w=600&q=80" class="gallery-img"
+              alt="Edificio municipal de Cholchol"
+              data-full="https://images.unsplash.com/photo-1560179707-f14e90ef3623?w=1400&q=90" tabindex="0"
+              role="button" aria-label="Ampliar imagen: Edificio municipal" loading="lazy" />
+          </div>
+          <div class="col-6 col-md-4 col-lg-3 reveal">
+            <img src="https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?w=600&q=80" class="gallery-img"
+              alt="Naturaleza y bosque nativo de la zona de Cholchol"
+              data-full="https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?w=1400&q=90" tabindex="0"
+              role="button" aria-label="Ampliar imagen: Bosque nativo" loading="lazy" />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Lightbox CE3: DOM -->
+    <div id="lightbox" role="dialog" aria-modal="true" aria-label="Imagen ampliada">
+      <button id="lightbox-close" aria-label="Cerrar imagen">
+        <i class="bi bi-x" aria-hidden="true"></i>
+      </button>
+      <img id="lightbox-img" src="" alt="" />
+    </div>
+
+    <!-- =============================================
+     PREGUNTAS FRECUENTES - CE1: Evento acordeón
+============================================= -->
+    <section id="preguntas" class="py-5" aria-labelledby="faq-heading">
+      <div class="container">
+        <div class="row justify-content-center">
+          <div class="col-lg-8">
+            <div class="text-center mb-4 reveal">
+              <p class="text-uppercase fw-bold small mb-1" style="color:var(--color-secondary);letter-spacing:1px;">
+                Ayuda
+              </p>
+              <h2 class="section-title text-center" id="faq-heading">Preguntas Frecuentes</h2>
+            </div>
+
+            <!-- CE1: Eventos del acordeón Bootstrap -->
+            <div class="accordion reveal" id="faqAccordion">
+              <div class="accordion-item border mb-2 rounded overflow-hidden shadow-sm">
+                <h3 class="accordion-header">
+                  <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#faq1"
+                    aria-expanded="true" aria-controls="faq1">
+                    ¿Cuáles son los horarios de atención de la Municipalidad?
+                  </button>
+                </h3>
+                <div id="faq1" class="accordion-collapse collapse show" data-bs-parent="#faqAccordion">
+                  <div class="accordion-body text-muted">
+                    La Municipalidad de Cholchol atiende de <strong>lunes a viernes</strong> de 08:30 a 14:00 hrs
+                    y de 15:00 a 17:00 hrs. La oficina de partes cierra a las 14:00 hrs. Los días de festival
+                    municipal el horario puede variar.
+                  </div>
+                </div>
+              </div>
+
+              <div class="accordion-item border mb-2 rounded overflow-hidden shadow-sm">
+                <h3 class="accordion-header">
+                  <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#faq2" aria-expanded="false" aria-controls="faq2">
+                    ¿Cómo puedo solicitar un certificado de residencia?
+                  </button>
+                </h3>
+                <div id="faq2" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                  <div class="accordion-body text-muted">
+                    Puedes solicitarlo de forma presencial en la oficina de partes o de forma digital a través
+                    de nuestra sección de <a href="#tramites">trámites en línea</a>. Necesitarás tu RUT,
+                    número de serie de cédula de identidad y dirección actualizada.
+                  </div>
+                </div>
+              </div>
+
+              <div class="accordion-item border mb-2 rounded overflow-hidden shadow-sm">
+                <h3 class="accordion-header">
+                  <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#faq3" aria-expanded="false" aria-controls="faq3">
+                    ¿Dónde puedo pagar mis contribuciones o patentes?
+                  </button>
+                </h3>
+                <div id="faq3" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                  <div class="accordion-body text-muted">
+                    Los pagos pueden realizarse en nuestra tesorería municipal, en el portal
+                    <strong>Tesorerías en Línea</strong> del Servicio de Tesorerías (tes.cl),
+                    en Caja Los Andes, BancoEstado y Servipag.
+                  </div>
+                </div>
+              </div>
+
+              <div class="accordion-item border rounded overflow-hidden shadow-sm">
+                <h3 class="accordion-header">
+                  <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#faq4" aria-expanded="false" aria-controls="faq4">
+                    ¿Cómo puedo postular a subsidios o beneficios municipales?
+                  </button>
+                </h3>
+                <div id="faq4" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                  <div class="accordion-body text-muted">
+                    Dirígete a la Dirección de Desarrollo Comunitario (DIDECO) o contacta nuestro
+                    Departamento Social. También puedes enviar tus datos a través del formulario de
+                    <a href="#contacto">contacto</a> para que un funcionario te oriente.
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =============================================
+     MAPA + CONTACTO - CE2: Validación formulario
+============================================= -->
+    <section id="contacto" class="py-5" aria-labelledby="contacto-heading">
+      <div class="container">
+        <div class="text-center mb-5 reveal">
+          <p class="text-uppercase fw-bold small mb-1" style="color:var(--color-secondary);letter-spacing:1px;">
+            Comunícate con nosotros
+          </p>
+          <h2 class="section-title text-center" id="contacto-heading">Contacto</h2>
+        </div>
+
+        <div class="row g-5">
+          <!-- Mapa -->
+          <div class="col-lg-5 reveal">
+            <h3 class="h5 mb-3" style="color:var(--color-primary);">Encuéntranos</h3>
+            <div class="map-wrapper" aria-label="Mapa de ubicación Municipalidad de Cholchol">
+              <iframe
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3068.4!2d-72.8354!3d-38.5977!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x9614d7f7e0000001%3A0x1!2sMunicipalidad+de+Cholchol!5e0!3m2!1ses!2scl!4v1714900000000"
+                allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+                title="Mapa con la ubicación de la Municipalidad de Cholchol"
+                aria-label="Mapa de Google con la ubicación de la Municipalidad">
+              </iframe>
+            </div>
+
+            <div class="mt-4 d-flex flex-column gap-3">
+              <div class="d-flex align-items-center gap-3">
+                <div class="tramite-icon flex-shrink-0" aria-hidden="true">
+                  <i class="bi bi-geo-alt-fill"></i>
+                </div>
+                <div>
+                  <p class="fw-bold mb-0" style="font-size:.9rem;">Dirección</p>
+                  <p class="text-muted mb-0" style="font-size:.88rem;">O'Higgins 502, Cholchol, La Araucanía</p>
+                </div>
+              </div>
+              <div class="d-flex align-items-center gap-3">
+                <div class="tramite-icon flex-shrink-0" aria-hidden="true">
+                  <i class="bi bi-clock-fill"></i>
+                </div>
+                <div>
+                  <p class="fw-bold mb-0" style="font-size:.9rem;">Horario</p>
+                  <p class="text-muted mb-0" style="font-size:.88rem;">Lun–Vie: 08:30–14:00 y 15:00–17:00</p>
+                </div>
+              </div>
+              <div class="d-flex align-items-center gap-3">
+                <div class="tramite-icon flex-shrink-0" aria-hidden="true">
+                  <i class="bi bi-telephone-fill"></i>
+                </div>
+                <div>
+                  <p class="fw-bold mb-0" style="font-size:.9rem;">Teléfono</p>
+                  <p class="text-muted mb-0" style="font-size:.88rem;">(+56 45) 2 641000</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Formulario CE2 -->
+          <div class="col-lg-7 reveal">
+            <div class="contact-form-wrap">
+              <h3 class="h5 mb-4" style="color:var(--color-primary);">
+                <i class="bi bi-envelope-fill me-2" aria-hidden="true"></i>
+                Envíanos un mensaje
+              </h3>
+
+              <!-- Alerta resultado CE2 -->
+              <div id="form-alert-success" class="form-alert alert alert-success" role="alert" aria-live="assertive">
+                <i class="bi bi-check-circle-fill fs-5" aria-hidden="true"></i>
+                <span>¡Mensaje enviado correctamente! Te responderemos en 48 horas hábiles.</span>
+              </div>
+              <div id="form-alert-error" class="form-alert alert alert-danger" role="alert" aria-live="assertive">
+                <i class="bi bi-exclamation-triangle-fill fs-5" aria-hidden="true"></i>
+                <span>Por favor, corrige los errores del formulario antes de enviar.</span>
+              </div>
+
+              <form id="contactForm" novalidate aria-label="Formulario de contacto">
+                <div class="row g-3">
+                  <!-- Nombre CE2 -->
+                  <div class="col-md-6">
+                    <label for="nombre" class="form-label">
+                      Nombre completo <span class="text-danger" aria-hidden="true">*</span>
+                    </label>
+                    <input type="text" id="nombre" name="nombre" class="form-control" placeholder="Ej: María González"
+                      autocomplete="name" aria-required="true" aria-describedby="nombre-feedback" />
+                    <div id="nombre-feedback" class="feedback-msg" aria-live="polite"></div>
+                  </div>
+
+                  <!-- Apellido -->
+                  <div class="col-md-6">
+                    <label for="apellido" class="form-label">
+                      Apellido <span class="text-danger" aria-hidden="true">*</span>
+                    </label>
+                    <input type="text" id="apellido" name="apellido" class="form-control" placeholder="Ej: Pérez"
+                      autocomplete="family-name" aria-required="true" aria-describedby="apellido-feedback" />
+                    <div id="apellido-feedback" class="feedback-msg" aria-live="polite"></div>
+                  </div>
+
+                  <!-- Email CE2 -->
+                  <div class="col-md-6">
+                    <label for="email" class="form-label">
+                      Correo electrónico <span class="text-danger" aria-hidden="true">*</span>
+                    </label>
+                    <input type="email" id="email" name="email" class="form-control" placeholder="correo@ejemplo.cl"
+                      autocomplete="email" aria-required="true" aria-describedby="email-feedback" />
+                    <div id="email-feedback" class="feedback-msg" aria-live="polite"></div>
+                  </div>
+
+                  <!-- Teléfono CE2 -->
+                  <div class="col-md-6">
+                    <label for="telefono" class="form-label">Teléfono</label>
+                    <input type="tel" id="telefono" name="telefono" class="form-control" placeholder="+56 9 XXXX XXXX"
+                      autocomplete="tel" aria-describedby="telefono-feedback" />
+                    <div id="telefono-feedback" class="feedback-msg" aria-live="polite"></div>
+                  </div>
+
+                  <!-- Asunto -->
+                  <div class="col-12">
+                    <label for="asunto" class="form-label">
+                      Asunto <span class="text-danger" aria-hidden="true">*</span>
+                    </label>
+                    <select id="asunto" name="asunto" class="form-select" aria-required="true"
+                      aria-describedby="asunto-feedback">
+                      <option value="">-- Selecciona un asunto --</option>
+                      <option value="tramite">Consulta de trámite</option>
+                      <option value="denuncia">Denuncia</option>
+                      <option value="sugerencia">Sugerencia</option>
+                      <option value="beneficio">Beneficio social</option>
+                      <option value="otro">Otro</option>
+                    </select>
+                    <div id="asunto-feedback" class="feedback-msg" aria-live="polite"></div>
+                  </div>
+
+                  <!-- Mensaje CE2 -->
+                  <div class="col-12">
+                    <label for="mensaje" class="form-label">
+                      Mensaje <span class="text-danger" aria-hidden="true">*</span>
+                    </label>
+                    <textarea id="mensaje" name="mensaje" class="form-control" rows="5"
+                      placeholder="Describe tu consulta con el mayor detalle posible..." maxlength="500"
+                      aria-required="true" aria-describedby="mensaje-feedback mensaje-counter"></textarea>
+                    <div id="mensaje-counter" class="char-counter" aria-live="polite">0 / 500 caracteres</div>
+                    <div id="mensaje-feedback" class="feedback-msg" aria-live="polite"></div>
+                  </div>
+
+                  <!-- Términos CE1: Evento change -->
+                  <div class="col-12">
+                    <div class="form-check">
+                      <input class="form-check-input" type="checkbox" id="terminos" name="terminos" aria-required="true"
+                        aria-describedby="terminos-feedback" />
+                      <label class="form-check-label" for="terminos" style="font-size:.88rem;">
+                        Acepto la <a href="#">política de privacidad</a> y el tratamiento de mis datos
+                        personales conforme a la Ley 19.628.
+                        <span class="text-danger" aria-hidden="true">*</span>
+                      </label>
+                      <div id="terminos-feedback" class="feedback-msg" aria-live="polite"></div>
+                    </div>
+                  </div>
+
+                  <!-- Submit CE2 -->
+                  <div class="col-12">
+                    <button type="submit" id="btn-submit" class="btn-submit" aria-label="Enviar formulario">
+                      <i class="bi bi-send-fill me-2" aria-hidden="true"></i>
+                      <span id="btn-submit-text">Enviar mensaje</span>
+                    </button>
+                  </div>
+                </div>
+              </form>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- =============================================
+     FOOTER
+============================================= -->
+  <footer class="pt-5 pb-3 mt-0">
+    <div class="container">
+      <div class="row g-4">
+        <div class="col-md-4">
+          <div class="d-flex align-items-center gap-2 mb-3">
+            <a class="navbar-brand d-flex align-items-center gap-2" href="#" aria-label="Ir al inicio">
+              <img src="/logocholchol.png" alt="Logo" />
+            </a>
+            <span style="font-family:var(--font-heading);color:#fff;font-size:1rem;font-weight:700;">
+              Municipalidad de Cholchol
+            </span>
+          </div>
+          <p style="font-size:.88rem;">
+            Trabajamos cada día por el bienestar y el progreso de las familias de Cholchol,
+            con transparencia, participación y compromiso.
+          </p>
+          <div class="d-flex gap-3 mt-3">
+            <a href="#" aria-label="Facebook de la Municipalidad">
+              <i class="bi bi-facebook fs-5"></i>
+            </a>
+            <a href="#" aria-label="Instagram de la Municipalidad">
+              <i class="bi bi-instagram fs-5"></i>
+            </a>
+            <a href="#" aria-label="YouTube de la Municipalidad">
+              <i class="bi bi-youtube fs-5"></i>
+            </a>
+          </div>
+        </div>
+
+        <div class="col-6 col-md-2">
+          <h6>Municipio</h6>
+          <ul>
+            <li><a href="#">Alcaldía</a></li>
+            <li><a href="#">Concejo Municipal</a></li>
+            <li><a href="#">Organigrama</a></li>
+            <li><a href="#">Transparencia</a></li>
+            <li><a href="#">Licitaciones</a></li>
+          </ul>
+        </div>
+
+        <div class="col-6 col-md-2">
+          <h6>Servicios</h6>
+          <ul>
+            <li><a href="#tramites">Trámites online</a></li>
+            <li><a href="#">DIDECO</a></li>
+            <li><a href="#">OMIL</a></li>
+            <li><a href="#">DAEM</a></li>
+            <li><a href="#">CESFAM</a></li>
+          </ul>
+        </div>
+
+        <div class="col-md-4">
+          <h6>Contacto</h6>
+          <address style="font-style:normal;font-size:.88rem;">
+            <p class="mb-1"><i class="bi bi-geo-alt-fill me-2 text-warning" aria-hidden="true"></i>O'Higgins 502,
+              Cholchol</p>
+            <p class="mb-1"><i class="bi bi-telephone-fill me-2 text-warning" aria-hidden="true"></i>(+56 45) 2 641000
+            </p>
+            <p class="mb-3"><i class="bi bi-envelope-fill me-2 text-warning"
+                aria-hidden="true"></i>municipio@municholchol.cl</p>
+          </address>
+          <p class="mb-0" style="font-size:.82rem;">
+            <i class="bi bi-clock me-1" aria-hidden="true"></i>
+            Lun–Vie: 08:30–14:00 / 15:00–17:00 hrs
+          </p>
+        </div>
+      </div>
+
+      <hr class="footer-divider my-4" />
+
+      <div class="d-flex flex-wrap justify-content-between align-items-center footer-bottom gap-2">
+        <p class="mb-0">© 2026 Municipalidad de Cholchol. Todos los derechos reservados.</p>
+        <div class="d-flex gap-3">
+          <a href="#">Política de privacidad</a>
+          <a href="#">Mapa del sitio</a>
+          <a href="#">Accesibilidad</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Botón volver arriba CE1 -->
+  <button id="back-top" aria-label="Volver al inicio de la página">
+    <i class="bi bi-arrow-up" aria-hidden="true"></i>
+  </button>
+
+  <!-- Bootstrap 5 JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/app.js"></script>
+</body>
+
+</html>
